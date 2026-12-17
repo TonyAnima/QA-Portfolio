@@ -7,7 +7,7 @@ This repository demonstrates my practical skills in **Manual Web Testing, Test D
 ## Contact & Profiles
 - **Location:** Bangkok, Thailand (ready for on-site / hybrid roles)
 - **LinkedIn:** [linkedin.com/in/anton-zverkov](https://www.linkedin.com/in/anton-zverkov)
-- **Email:** tonyannima@gmail.com
+- **Email:** zverkovthai@icloud.com
 
 ## Repository Structure
 
